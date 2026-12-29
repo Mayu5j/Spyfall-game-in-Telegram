@@ -1,2 +1,2 @@
 # Spyfall-game-in-Telegram
-MVP of game. Written by CHATGPT. For python
+MVP of the game. Ready to work*
